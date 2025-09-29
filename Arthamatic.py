@@ -1,7 +1,5 @@
-name=input("Enter the nmae:")
+name=input("Enter the name:")
 usn=input("Enter the USS:")
 course=input("Enter the course:")
+college=input("Enter the college:")
 
-print("Nmae:"name)
-print("USN:"usn)
-print("Course:"course)
